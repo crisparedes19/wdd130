@@ -1,3 +1,9 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 :root {
     --background-or-main-color: #0B3D0B;
     --border: 1px solid #0B3D0B;
@@ -23,6 +29,8 @@ h1 {
 }
 
 main img {
+    float: right;
+    margin: 10px;
     width: 150px;
     height: auto;
     border: var(--border);
@@ -36,20 +44,32 @@ p {
 
 aside {
     width: 350px;
-    margin: 1rem;
-    border: var(--border);
-    padding: 1rem;
-    background-color: #E8F3E8;
     text-align: center;
+    position: relative;
+}
+
+aside h2 {
+    position: absolute;
+    right: 135px;
 }
 
 aside img {
     width: 200px;
     height: auto;
+
 }
 
 footer {
     margin-top: 5rem;
     border-top: 2px dotted var(--background-or-main-color);
     text-align: center;
+}
+
+/* Class Selectors*/
+
+.box {
+    margin: 1rem;
+    padding: 1rem;
+    border: var(--border);
+    background-color: #E8F3E8;
 }
