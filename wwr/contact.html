@@ -62,9 +62,14 @@
                 </div>
                 <fieldset class="form-purpose">
                     <legend>Message Purpose</legend>
-                    <label><input type="radio" id="messagepurpose" name="messagepurpose" value="inquiry">General Inquiry</label>
-                    <label><input type="radio" id="messagepurpose" name="messagepurpose" value="reservation">Reservation Question</label>
-                    <label><input type="radio" id="messagepurpose" name="messagepurpose" value="suggestion">Website Suggestion</label>
+                    <input type="radio" id="inquiry" name="messagepurpose" value="inquiry">
+                    <label for="inquiry">General Inquiry</label>
+
+                    <input type="radio" id="reservation" name="messagepurpose" value="reservation">
+                    <label for="reservation">Reservation Question</label>
+
+                    <input type="radio" id="suggestion" name="messagepurpose" value="suggestion">
+                    <label for="suggestion">Website Suggestion</label>
                 </fieldset>
                 <div class="form-message">
                     <label for="message">Message</label>
