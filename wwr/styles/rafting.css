@@ -205,7 +205,7 @@ footer p {
     justify-content: center;
 }
 
-iframe {
+.map {
     grid-column: 1/2;
     grid-row: 1/2;
     margin: 10px 10px 0 0;
