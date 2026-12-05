@@ -314,3 +314,114 @@ input[type="checkbox"] {
     height: 300px;
     margin-top: 10px;
 }
+
+/* index.html design below*/
+
+.hero-index {
+    position: relative;
+}
+
+.hero-index img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-index h1 {
+    position: absolute;
+    top: 350px;
+    left: 30px;
+    color: var(--background-color);
+    font-size: 34px;
+}
+
+.hero-index p {
+    position: absolute;
+    width: 370px;
+    top: 400px;
+    left: 5px;
+    color: var(--background-color);
+    font-size: 25px;
+}
+
+.newsletter {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.newsletter p {
+    margin-top: 3px;
+}
+
+.newsletter form {
+    margin: 0;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+.newsletter-form {
+    display: grid;
+    grid-template-columns: 100px 400px;
+    align-items: center;
+}
+
+.newsletter form button {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    font-size: 17px;
+    border-radius: 5px;
+}
+
+.newsletter form button:hover {
+    background-color: #164b32c7;
+}
+
+.action-call {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.action-call div {
+    margin-top: 40px;
+}
+
+.action-call div a {
+    padding: 20px;
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.action-call div a:hover {
+    background-color: #164b32c7;
+}
+
+.purpose {
+    margin: 40px 0 0 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.purpose figure {
+    text-align: center;
+}
+
+.purpose img {
+    width: 100%;
+    height: 250px;
+    border-radius: 20px;
+}
+
+.purpose figcaption {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.purpose p {
+    margin: 9px 0 0 0;
+    padding: 0 60px 0;
+}

@@ -4,11 +4,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Home | River Rush Whitewater Rafting</title>
+    <meta name="description" content="A web development project focused on showcasing whitewater rafting adventures and outdoor activities.">
+    <meta name="author" content="Cristian Paredes">
+    <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
-
+    <header>
+        <img src="images/rafting-logo.png" alt="My rafting website logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="hero-index">
+            <img src="images/hero-image-index.jpg" alt="background image for the home page">
+            <h1>RIDE THE RAPIDS!</h1>
+            <p>Get ready to paddle, explore, and create memories on the river.</p>
+        </div>
+        <section class="newsletter">
+            <h2>Stay In The Loop!</h2>
+            <p>Subscribe to RiverRush updates and be the first to hear about exciting trips, special offers, and river adventures.</p>
+            <form>
+                <div class="newsletter-form">
+                    <label for="fullname">Your Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+                </div>
+                <div class="newsletter-form">
+                    <label for="useremail">Your Email:</label>
+                    <input type="email" id="useremail" name="useremail" placeholder="Enter your email address" required>
+                </div>
+                <button type="submit">SUBSCRIBE</button>
+            </form>
+        </section>
+        <section class="action-call">
+            <h2> Are You Ready for Your Next Adventure?</h2>
+            <p>Whether you're looking for an exciting challenge or a memorable experience with friends, RiverRush has an adventure waiting for you.</p>
+            <div>
+                <a href="trips.html">EXPLORE OUR TRIPS</a>
+            </div>
+        </section>
+        <section class="purpose">
+            <figure>
+                <img src="images/purpose.jpg" alt="People rafting in the river">
+                <figcaption>Adventure for everyone</figcaption>
+                <p>Introduce the rafting experiences and adventures visitors can enjoy.</p>
+            </figure>
+            <figure>
+                <img src="images/purpose2.jpg" alt="People enjoying of their rafting experience">
+                <figcaption>Memories Worth Sharing</figcaption>
+                <p>Explain the experience, teamwork, and memories RiverRush wants to offer.</p>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <p>©️ 2026 | River Rush Whitewater Rafting | Cristian Paredes</p>
+        <nav class="socialmedia">
+            <a href="https://instagram.com" target="_blank"><img src="images/instagram.svg" alt="Instagram Icon"></a>
+            <a href="https://facebook.com" target="_blank"><img src="images/facebook.svg" alt="Facebook Icon"></a>
+            <a href="https://linkedin.com" target="_blank"><img src="images/linkedin.svg" alt="LinkedIn Icon"></a>
+        </nav>
+    </footer>
 </body>
 
 </html>
