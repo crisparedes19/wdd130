@@ -5,7 +5,6 @@
     --heading-font: "Bebas Neue", "Oswald", sans-serif;
     --body-font: "Open Sans", "Roboto", sans-serif;
     --accent-color: #8CCB35;
-    --secondary-color: #16A6A6;
 }
 
 * {
@@ -195,6 +194,10 @@ footer p {
 
 .information {
     text-align: center;
+}
+
+.information h1 {
+    margin-bottom: 15px;
 }
 
 .information p {
@@ -446,7 +449,6 @@ input[type="checkbox"] {
     position: absolute;
     right: 150px;
     top: 10px;
-    font-weight: 800px;
     font-size: 40px;
     color: var(--background-color);
     text-shadow: 2px 6px 4px var(--primary-color);
